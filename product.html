@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Samsara Creation</title>
+  <meta
+    name="description"
+    content="Explore detailed craftsmanship, yarn materials, color variations, and custom enquiry options for Samsara Creation handmade crochet products."
+  />
+  <link rel="icon" type="image/png" href="assets/logo/fevicon.png" />
+  <link rel="shortcut icon" type="image/png" href="assets/logo/fevicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo/fevicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="product">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="section section--compact">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="collection.html">Collections</a>
+          <span aria-hidden="true">/</span>
+          <a href="collection.html" id="breadcrumb-category-link">Category</a>
+          <span aria-hidden="true">/</span>
+          <span id="breadcrumb-product-name" style="color:var(--dark-text);font-weight:500;">Creation</span>
+        </nav>
+
+        <div id="product-detail-mount"></div>
+      </div>
+    </section>
+
+    <!-- Product Enquiry Form -->
+    <section class="section section--beige">
+      <div class="container" style="max-width:760px;">
+        <div class="form-card">
+          <span class="eyebrow">Custom &amp; Product Enquiry</span>
+          <h2 style="font-size:1.9rem;margin-bottom:8px;">Ask a Question About This Creation</h2>
+          <p style="font-size:0.92rem;color:var(--muted-text);margin-bottom:20px;">
+            For direct pricing, click &ldquo;ASK FOR PRICE&rdquo; above to visit our Instagram (@samsara_creation), or prepare your custom enquiry below.
+          </p>
+
+          <form class="form-grid" id="product-enquiry-form" novalidate>
+            <div class="form-field">
+              <label for="prod-enq-name">Full Name *</label>
+              <input type="text" id="prod-enq-name" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="prod-enq-product">Product of Interest *</label>
+                <select id="prod-enq-product" required></select>
+              </div>
+              <div class="form-field">
+                <label for="prod-enq-qty">Quantity Required *</label>
+                <input type="number" id="prod-enq-qty" min="1" value="1" required />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="prod-enq-message">Message / Custom Requirements *</label>
+              <textarea
+                id="prod-enq-message"
+                rows="3"
+                placeholder="Share preferred yarn colors, dimensions, or custom gift notes..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-feedback" id="prod-enq-feedback"></div>
+
+            <div>
+              <button type="submit" class="btn btn--primary btn--block">Submit Enquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">You May Also Love</span>
+            <h2 class="section-title">Related Creations</h2>
+          </div>
+          <a href="collection.html" class="btn btn--outline btn--sm">View All Creations</a>
+        </div>
+        <div class="products-grid" id="related-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

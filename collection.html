@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — Samsara Creation | Handmade Woolen &amp; Crochet Atelier</title>
+  <meta
+    name="description"
+    content="Browse the complete Samsara Creation handmade woolen and crochet catalogue: dolls, hair accessories, rings, keychains, woolen bags, and home decor gifts."
+  />
+  <link rel="icon" type="image/png" href="assets/logo/fevicon.png" />
+  <link rel="shortcut icon" type="image/png" href="assets/logo/fevicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo/fevicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="collection">
+  <div id="site-header-mount"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Handmade Catalogue</span>
+        <h1>Explore Our Creations</h1>
+        <p>
+          Filter by category, search by style or yarn detail, and click &ldquo;ASK FOR PRICE&rdquo; on any creation to message us directly on Instagram.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="collection-filter-pills" role="group" aria-label="Filter by product category"></div>
+
+          <div class="catalog-controls">
+            <div class="search-input-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="collection-search-input"
+                placeholder="Search creations..."
+                aria-label="Search creations"
+              />
+            </div>
+
+            <select id="collection-sort-select" class="sort-select" aria-label="Sort creations">
+              <option value="newest">Sort: Newest</option>
+              <option value="az">Sort: A – Z</option>
+              <option value="za">Sort: Z – A</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="collection-count-label" style="font-size:0.88rem;color:var(--muted-text);margin-bottom:22px;"></p>
+
+        <div class="products-grid" id="collection-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
